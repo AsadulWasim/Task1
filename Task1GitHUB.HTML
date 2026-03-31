@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Programs</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0f8ff;
+            text-align: center;
+        }
+        h1 {
+            color: darkblue;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        button {
+            margin: 5px;
+            padding: 10px;
+            background-color: teal;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>JavaScript Programs</h1>
+
+    <div class="container">
+        <p id="output">Click a button to see result</p>
+
+        <button onclick="showDataTypes()">Data Types</button>
+        <button onclick="arithmetic()">Arithmetic</button>
+        <button onclick="comparison()">Comparison</button>
+        <button onclick="logical()">Logical</button>
+    </div>
+
+    <script>
+
+        // 1. Variables & Data Types
+        function showDataTypes() {
+            let name = "Asadul Wasim";   // string
+            let age = 17;        // number
+            let student = true;  // boolean
+
+            document.getElementById("output").innerHTML =
+                "Name: " + name + "<br>" +
+                "Age: " + age + "<br>" +
+                "Student: " + student;
+        }
+
+        // 2. Arithmetic Operators
+        function arithmetic() {
+            let a = 10, b = 5;
+
+            document.getElementById("output").innerHTML =
+                "a = 10, b = 5<br>" +
+                "Addition: " + (a + b) + "<br>" +
+                "Subtraction: " + (a - b) + "<br>" +
+                "Multiplication: " + (a * b) + "<br>" +
+                "Division: " + (a / b);
+        }
+
+        // 3. Comparison Operators
+        function comparison() {
+            let x = 10, y = 20;
+
+            document.getElementById("output").innerHTML =
+                "x = 10, y = 20<br>" +
+                "x == y: " + (x == y) + "<br>" +
+                "x != y: " + (x != y) + "<br>" +
+                "x > y: " + (x > y) + "<br>" +
+                "x < y: " + (x < y);
+        }
+
+        // 4. Logical Operators
+        function logical() {
+            let age = 18;
+            let hasID = true;
+
+            document.getElementById("output").innerHTML =
+                "Age = 18, Has ID = true<br>" +
+                "Access (age>=18 && hasID): " + (age >= 18 && hasID) + "<br>" +
+                "Either condition (||): " + (age >= 18 || hasID) + "<br>" +
+                "Not (!): " + !(age >= 18);
+        }
+
+    </script>
+
+</body>
+</html>
